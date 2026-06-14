@@ -1,6 +1,6 @@
 # zynu-analytics
 
-Python analytics pipeline for the [ZynU](https://zynu.net) platform.
+Python analytics pipeline for the ZynU platform.
 Collects view and engagement events, aggregates them into daily summaries,
 and exports to CSV, JSON, or PostgreSQL.
 
@@ -37,4 +37,4 @@ utils/
 
 ## License
 
-MIT © [ZynU](https://zynu.net)
+MIT © ZynU
