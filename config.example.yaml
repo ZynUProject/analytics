@@ -1,0 +1,13 @@
+zynu:
+  api_key: "zynu_your_api_key_here"
+
+collector:
+  poll_interval_seconds: 60
+  batch_size: 500
+
+exporter:
+  format: "csv"          # csv | json | db
+  output_dir: "./output"
+
+database:
+  url: "postgresql://user:pass@host:5432/zynu_analytics"
